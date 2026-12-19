@@ -1,4 +1,12 @@
-# MediaCompass-APK
+<div align="center">
+<h1>パスキー・Autofill・各社ログイン対応</h1>
+<p><strong>Google / Microsoft / Apple のログイン、Android標準のパスワード管理、パスキーに対応</strong></p>
+<p>MediaCompass — Android arm64 ブラウザ・メディア管理アプリ</p>
+</div>
+
+---
+
+## MediaCompass-APK
 
 MediaCompassのAndroid arm64向けAPK配布リポジトリです。ブラウザ、ローカルメディア管理、保存、再生を1つのアプリで扱います。
 
