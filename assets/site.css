@@ -78,6 +78,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .eyebrow.light { color: #bfe8d6; }
 .hero h1 { max-width: 620px; margin-bottom: 24px; font-size: clamp(3rem, 5.4vw, 5.1rem); font-weight: 800; letter-spacing: -.065em; line-height: 1.12; }
 .hero h1 span { display: block; color: var(--forest); }
+.hero h1.hero-suite-title { margin-bottom: 12px; font-size: clamp(2.2rem, 3.5vw, 3.15rem); letter-spacing: -.055em; line-height: 1.18; }
+.hero-suite-summary { max-width: 570px; margin-bottom: 12px; color: var(--ink); font-size: 1.02rem; font-weight: 800; line-height: 1.7; }
 .hero-lead { max-width: 570px; margin-bottom: 30px; color: #53625b; font-size: 1.08rem; line-height: 1.9; }
 .hero-actions, .download-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .button { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 22px; border: 1px solid transparent; border-radius: 999px; font-size: .94rem; font-weight: 800; line-height: 1.2; text-decoration: none; transition: transform .2s, background .2s, color .2s, border-color .2s; }
@@ -300,6 +302,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .hero { padding-top: 48px; }
   .hero h1 { font-size: clamp(2.6rem, 13vw, 4rem); }
   .hero-lead { font-size: .96rem; }
+  .hero h1.hero-suite-title { font-size: 2rem; }
   .hero-actions { flex-direction: column; }
   .hero-actions .button { width: 100%; }
   .hero-visual { min-height: 590px; transform: scale(.86); margin: -32px -35px; }
