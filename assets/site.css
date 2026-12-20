@@ -43,7 +43,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .publication-icon .icon { width: 18px; height: 18px; }
 .publication-inner p { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px; align-items: baseline; margin: 0; font-size: .78rem; line-height: 1.55; }
 .publication-inner strong { font-size: .82rem; letter-spacing: .01em; }
-.publication-badge { padding: 3px 9px; border: 1px solid rgba(93, 45, 30, .14); border-radius: 999px; background: rgba(255, 255, 255, .52); font-size: .68rem; font-weight: 800; white-space: nowrap; }
+.publication-badge { padding: 3px 9px; border: 1px solid rgba(93, 45, 30, .14); border-radius: 999px; background: rgba(255, 255, 255, .52); font-size: .68rem; font-weight: 800; }
 
 .site-header {
   position: sticky;
