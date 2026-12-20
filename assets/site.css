@@ -163,6 +163,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .journey-youtube { background: #fbebe4; }
 .journey-missav { background: #eef8f3; }
 .journey-compass { background: #f5f2f9; }
+.missav-av { color: #cf2e55; }
 .journey-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 26px; }
 .journey-number { color: rgba(18, 63, 49, .16); font-size: 2.7rem; font-weight: 900; letter-spacing: -.08em; line-height: 1; }
 .journey-icon { width: 52px; height: 52px; display: grid; place-items: center; border-radius: 17px; color: var(--forest); }
