@@ -186,6 +186,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .list-icon .icon { width: 17px; height: 17px; }
 .journey-list strong { display: block; margin-bottom: 2px; font-size: .83rem; line-height: 1.45; }
 .journey-list div span { display: block; color: var(--muted); font-size: .7rem; line-height: 1.65; }
+.journey-list .list-highlight strong { color: var(--forest); font-size: 1.16rem; font-weight: 900; letter-spacing: -.025em; }
 .journey-visual { margin: auto 0 0; padding-top: 20px; }
 .mock-queue { display: grid; gap: 9px; }
 .mock-queue > div { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 5px 12px; padding: 11px 12px; border-radius: 12px; background: #fff; font-size: .7rem; }
