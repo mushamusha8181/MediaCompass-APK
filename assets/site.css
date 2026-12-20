@@ -201,6 +201,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .playback-demo i { grid-column: 1 / -1; height: 3px; margin-top: 5px; overflow: hidden; border-radius: 99px; background: #e8e5ef; }
 .playback-demo i b { display: block; width: 47%; height: 100%; background: #806f9d; }
 .playback-dot { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; color: #fff !important; background: var(--forest); font-size: .55rem !important; }
+.missav-caution { display: flex; align-items: flex-start; gap: 7px; margin: 14px 0 0; padding: 10px 12px; border: 1px solid #edc9b8; border-radius: 12px; color: #6d3423; background: #fbebe4; font-size: .67rem; font-weight: 600; line-height: 1.55; }
+.missav-caution .icon { width: 15px; height: 15px; margin-top: 2px; }
+.missav-caution strong { font-weight: 900; }
 .mirror-box { margin-top: 18px; padding: 15px; border-radius: 16px; background: rgba(255, 255, 255, .62); }
 .mirror-box > strong { display: block; margin-bottom: 9px; font-size: .76rem; }
 .mirror-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 10px; margin: 0; padding: 0; list-style: none; }
