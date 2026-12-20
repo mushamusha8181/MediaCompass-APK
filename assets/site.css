@@ -38,7 +38,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .skip-link:focus { transform: translateY(0); }
 
 .publication-notice { position: relative; z-index: 30; color: #5d2d1e; background: #fbe7d9; border-bottom: 1px solid #efcab4; }
-.publication-inner { min-height: 58px; display: flex; align-items: center; justify-content: center; gap: 12px; padding-block: 9px; text-align: center; }
+.publication-inner { min-height: 58px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding-block: 8px; text-align: center; }
 .publication-icon { width: 34px; height: 34px; display: grid; place-items: center; flex: none; border-radius: 11px; color: #fff; background: #9a4a31; }
 .publication-icon .icon { width: 18px; height: 18px; }
 .publication-copy { display: grid; gap: 2px; text-align: center; }
@@ -46,7 +46,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .publication-inner strong { font-size: .82rem; letter-spacing: .01em; }
 .publication-badge { padding: 3px 9px; border: 1px solid rgba(93, 45, 30, .14); border-radius: 999px; background: rgba(255, 255, 255, .52); font-size: .68rem; font-weight: 800; }
 .audience-note { color: #35463e; background: var(--mint-light); border-bottom: 1px solid rgba(18, 63, 49, .1); }
-.audience-note-inner { min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 10px; padding-block: 8px; text-align: center; }
+.audience-note-inner { min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding-block: 8px; text-align: center; }
 .audience-label { flex: none; padding: 3px 9px; border-radius: 999px; color: #fff; background: var(--forest); font-size: .64rem; font-weight: 900; }
 .audience-note p { margin: 0; font-size: .71rem; font-weight: 700; line-height: 1.55; }
 
@@ -307,11 +307,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 @media (max-width: 720px) {
   .container { width: min(calc(100% - 32px), var(--container)); }
-  .publication-inner { align-items: flex-start; text-align: left; }
-  .publication-copy { text-align: left; }
-  .publication-copy p { justify-content: flex-start; }
-  .audience-note-inner { align-items: flex-start; text-align: left; }
-  .audience-label { margin-top: 1px; }
+  .publication-inner { align-items: center; text-align: center; }
+  .publication-copy { text-align: center; }
+  .publication-copy p { justify-content: center; }
+  .audience-note-inner { align-items: center; text-align: center; }
   .header-inner { min-height: 68px; }
   .brand small { display: none; }
   .site-nav a { display: none; }
