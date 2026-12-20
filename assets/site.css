@@ -252,6 +252,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .release-status { display: flex; align-items: center; gap: 7px; margin: 14px 0 0; color: var(--muted); font-size: .67rem; }
 .release-status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #5e9b80; box-shadow: 0 0 0 4px #dcece4; }
 .download-caution { display: grid; grid-template-columns: 58px 1fr; align-items: start; gap: 20px; margin-top: 18px; padding: 30px 34px; border: 1px solid #e9b894; border-radius: 28px; color: #5d2d1e; background: #fff1e5; }
+.hero-caution { max-width: 570px; margin-inline: auto; }
 .caution-mark { width: 56px; height: 56px; display: grid; place-items: center; border-radius: 18px; color: #fff; background: #a4432b; font-size: 2rem; font-weight: 900; line-height: 1; }
 .caution-kicker { margin-bottom: 7px; color: #8f3f29; font-size: .7rem; font-weight: 900; letter-spacing: .1em; }
 .download-caution h3 { margin-bottom: 10px; font-size: clamp(1.45rem, 2.4vw, 2.05rem); letter-spacing: -.035em; line-height: 1.4; }
