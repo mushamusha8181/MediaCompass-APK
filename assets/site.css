@@ -362,3 +362,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .quality-table td:last-child { font-weight: 800; }
 .quality-table tr:last-child td { border-bottom: none; }
 .quality-note { color: var(--muted); font-size: .85rem; }
+
+.quality-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.quality-grid article { padding: 34px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #fff; }
+.quality-grid h3 { margin-bottom: 10px; font-size: 1.15rem; }
+.quality-grid p { margin-bottom: 0; color: var(--muted); font-size: .86rem; }
+@media (max-width: 900px) { .quality-grid { grid-template-columns: 1fr; } .quality-grid article { padding: 26px 20px; } }
