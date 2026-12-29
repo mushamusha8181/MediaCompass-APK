@@ -352,3 +352,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+.quality-table-title { margin: 44px 0 0; font-size: 1.3rem; letter-spacing: -.02em; }
+.quality-table-wrap { margin: 18px 0 10px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-soft); }
+.quality-table { width: 100%; border-collapse: collapse; }
+.quality-table th, .quality-table td { padding: 14px 20px; text-align: left; border-bottom: 1px solid var(--line); }
+.quality-table th { background: var(--mint-light); color: var(--forest); font-size: .8rem; letter-spacing: .06em; }
+.quality-table th:last-child, .quality-table td:last-child { text-align: right; }
+.quality-table td:last-child { font-weight: 800; }
+.quality-table tr:last-child td { border-bottom: none; }
+.quality-note { color: var(--muted); font-size: .85rem; }
