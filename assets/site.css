@@ -367,4 +367,4 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .quality-grid article { padding: 34px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #fff; }
 .quality-grid h3 { margin-bottom: 10px; font-size: 1.15rem; }
 .quality-grid p { margin-bottom: 0; color: var(--muted); font-size: .86rem; }
-@media (max-width: 900px) { .quality-grid { grid-template-columns: 1fr; } .quality-grid article { padding: 26px 20px; } }
+@media (max-width: 980px) { .quality-grid { grid-template-columns: 1fr; } .quality-grid article { padding: 26px 20px; } }
