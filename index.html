@@ -424,17 +424,59 @@
             <p>29言語分の翻訳を機械チェックし、抜けや不一致がないかを確認しています。</p>
           </article>
         </div>
-        <h3 class="quality-table-title">著名アプリとの内部品質比較</h3>
-        <p>同じ物差し（設計の一貫性、責任分担、コードの清潔さなど、100点満点）で著名なオープンソースアプリと比較すると、次の水準にあります。</p>
+        <h3 class="quality-table-title">内部品質スコアの詳細（全14項目）</h3>
+        <p>作りの質を14の項目で採点した内訳です（2026年12月28日測定）。</p>
         <div class="quality-table-wrap">
           <table class="quality-table">
-            <tr><th>アプリ</th><th>内部品質スコア</th></tr>
-            <tr><td>MediaCompass</td><td>90.0</td></tr>
-            <tr><td>Firefox for Android</td><td>80.6</td></tr>
-            <tr><td>Wikipedia アプリ</td><td>65.9</td></tr>
+            <tr><th>項目</th><th>MediaCompass</th><th>Firefox</th><th>Wikipedia</th></tr>
+            <tr><td>構造と境界（25点）</td><td>23</td><td>22</td><td>13</td></tr>
+            <tr><td>一元化と重複（20点）</td><td>19</td><td>17</td><td>12</td></tr>
+            <tr><td>ファイル規模（15点）</td><td>14</td><td>8</td><td>9</td></tr>
+            <tr><td>命名と読みやすさ（15点）</td><td>13</td><td>12</td><td>10</td></tr>
+            <tr><td>様式の一貫性（10点）</td><td>10</td><td>8</td><td>8</td></tr>
+            <tr><td>リソースの整理（10点）</td><td>9</td><td>9</td><td>9</td></tr>
+            <tr><td>エラー処理と記録（5点）</td><td>5</td><td>3</td><td>3</td></tr>
+            <tr><td>テストの整備度（10点）</td><td>8</td><td>9</td><td>4</td></tr>
+            <tr><td>セキュリティ・権限（10点）</td><td>9</td><td>8</td><td>7</td></tr>
+            <tr><td>依存関係の健全性（10点）</td><td>9</td><td>8</td><td>8</td></tr>
+            <tr><td>国際化の実装度（10点）</td><td>8</td><td>9</td><td>10</td></tr>
+            <tr><td>ドキュメント・台帳（10点）</td><td>9</td><td>9</td><td>5</td></tr>
+            <tr><td>ビルド・署名（10点）</td><td>8</td><td>8</td><td>7</td></tr>
+            <tr><td>静的パフォーマンス配慮（10点）</td><td>9</td><td>7</td><td>7</td></tr>
+            <tr><td>総合（170点満点）</td><td>153（90.0）</td><td>137（80.6）</td><td>112（65.9）</td></tr>
+            <tr><td>一貫性（100点満点・別枠）</td><td>94</td><td>85</td><td>74</td></tr>
           </table>
         </div>
-        <p class="quality-note">※ Google Chromeは開発規模が桁違いのため、同じ物差しでの採点対象外としています。</p>
+        <p class="quality-note">※ Google Chromeは開発規模が桁違いのため、同じ物差しでの採点対象外としています。Firefox／Wikipediaの行数・ファイル数はサンプリングによる推定を含みます。</p>
+        <h3 class="quality-table-title">テストとチェックの内訳</h3>
+        <p>変更のたびにGitHub Actionsで実行しているチェックの種類と、直近の結果です。</p>
+        <div class="quality-table-wrap">
+          <table class="quality-table">
+            <tr><th>種類</th><th>件数</th><th>エラー・失敗</th></tr>
+            <tr><td>JVM自動テスト</td><td>995件</td><td>0件（全合格）</td></tr>
+            <tr><td>Android Lint</td><td>全件</td><td>エラー 0件</td></tr>
+            <tr><td>ktlint（コード整形チェック）</td><td>全件</td><td>0件</td></tr>
+            <tr><td>detekt（静的解析）</td><td>全件</td><td>0件</td></tr>
+            <tr><td>翻訳チェック（29言語）</td><td>15,298件</td><td>不一致 0件</td></tr>
+            <tr><td>ローカライズUIテキスト検査</td><td>全件</td><td>違反 0件</td></tr>
+            <tr><td>Pythonテスト（品質管理スクリプト）</td><td>74件</td><td>0件（全合格）</td></tr>
+            <tr><td>JavaScriptテスト（再生・Shorts制御）</td><td>全件</td><td>0件（全合格）</td></tr>
+            <tr><td>アーキテクチャチェック（モジュール依存）</td><td>全件</td><td>違反 0件</td></tr>
+          </table>
+        </div>
+        <h3 class="quality-table-title">コードの規模</h3>
+        <div class="quality-table-wrap">
+          <table class="quality-table">
+            <tr><th>指標</th><th>MediaCompass</th><th>Firefox</th><th>Wikipedia</th></tr>
+            <tr><td>Kotlinファイル総数</td><td>769</td><td>3,539</td><td>1,123</td></tr>
+            <tr><td>本体（main）の行数</td><td>69,395行</td><td>推定 約227,000行</td><td>推定 約130,000行</td></tr>
+            <tr><td>Kotlin総行数</td><td>80,760行</td><td>—</td><td>—</td></tr>
+            <tr><td>モジュール数</td><td>20</td><td>130</td><td>実質 3〜4</td></tr>
+            <tr><td>最大ファイル</td><td>463行</td><td>2,031行</td><td>1,563行</td></tr>
+            <tr><td>500行超ファイル（本体）</td><td>0件</td><td>推定 約55件</td><td>推定 約38件</td></tr>
+            <tr><td>TODO／FIXME</td><td>0件／0件</td><td>未測定</td><td>93件／3件</td></tr>
+          </table>
+        </div>
       </div>
     </section>
 

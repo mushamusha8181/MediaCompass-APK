@@ -368,3 +368,5 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .quality-grid h3 { margin-bottom: 10px; font-size: 1.15rem; }
 .quality-grid p { margin-bottom: 0; color: var(--muted); font-size: .86rem; }
 @media (max-width: 980px) { .quality-grid { grid-template-columns: 1fr; } .quality-grid article { padding: 26px 20px; } }
+
+.quality-table th:not(:first-child), .quality-table td:not(:first-child) { text-align: right; }
